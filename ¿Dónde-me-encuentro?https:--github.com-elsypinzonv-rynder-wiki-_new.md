@@ -1,7 +1,4 @@
-
-### ¿Dónde me encuentro?
-
-En el mapa estarás representado con el icono de una persona azul. 
+##### En el mapa estarás representado con el icono de una persona azul. 
 
 ![Mapa](https://cloud.githubusercontent.com/assets/7050120/15599780/34d01908-23ab-11e6-8603-336a54675a8b.jpg)
 
